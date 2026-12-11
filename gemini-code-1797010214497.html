@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adınız Soyadınız — Kodlar</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #09090b;
+      color: #f4f4f5;
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      padding: 64px 20px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .profile { text-align: center; margin-bottom: 56px; }
+    .avatar {
+      width: 112px; height: 112px; border-radius: 50%;
+      object-fit: cover; border: 1px solid #27272a; margin-bottom: 18px;
+    }
+    h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+    .handle { color: #a1a1aa; font-family: monospace; margin: 6px 0 14px; font-size: 0.95rem; }
+    .role { color: #d4d4d8; font-size: 0.95rem; margin-bottom: 12px; }
+    .bio { color: #a1a1aa; line-height: 1.6; font-size: 0.95rem; }
+
+    .section-head {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.75rem; letter-spacing: 0.14em; color: #71717a;
+      border-bottom: 1px solid #18181b; padding-bottom: 10px; margin-bottom: 18px;
+    }
+    .card {
+      display: flex; gap: 16px; align-items: center;
+      background: #111114; border: 1px solid #222227; border-radius: 14px;
+      padding: 16px; text-decoration: none; color: inherit; margin-bottom: 12px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover { border-color: #3f3f46; transform: translateY(-1px); }
+    .card img {
+      width: 68px; height: 68px; border-radius: 10px;
+      object-fit: cover; flex-shrink: 0; background: #18181b;
+    }
+    .card-title { font-weight: 600; font-size: 1rem; margin-bottom: 4px; }
+    .card-desc { color: #a1a1aa; font-size: 0.88rem; margin-bottom: 6px; }
+    .card-date { color: #52525b; font-size: 0.78rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="profile">
+      <img class="avatar" src="profil.jpg" alt="Profil fotoğrafı" />
+      <h1>Adınız Soyadınız</h1>
+      <div class="handle">@kullaniciadiniz</div>
+      <p class="role">Geliştirici · İstanbul</p>
+      <p class="bio">Kısa tanıtım metniniz.<br />Projelerim ve denemelerim burada.</p>
+    </header>
+
+    <section>
+      <div class="section-head">
+        <span>KODLAR</span>
+        <span>01</span>
+      </div>
+
+      <a class="card" href="https://github.com/kullaniciadiniz/proje-adi" target="_blank" rel="noopener">
+        <img src="proje1.png" alt="Proje görseli" />
+        <div>
+          <div class="card-title">Proje Başlığı ✨</div>
+          <div class="card-desc">Bu çalışmanın ne işe yaradığını anlatan kısa açıklama.</div>
+          <div class="card-date">11 Aralık 2026</div>
+        </div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
